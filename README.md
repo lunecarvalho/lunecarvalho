@@ -3,7 +3,7 @@
 
 ```javascript
 const lune = {
-  role: "Data Science Student & Developer",
+  role: "Junior Data Scientist",
   education: "Data Science @ UNIVESP",
   stack: ["Python", "Pandas", "Scikit-learn", "NumPy", "NLTK", "spaCy"],
   focus: ["Data Science", "Machine Learning", "Natural Language Processing", "AI"],
